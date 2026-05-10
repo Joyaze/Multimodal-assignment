@@ -1,0 +1,842 @@
+[
+  {
+    "case_id": 0,
+    "model": "BLIP2",
+    "query": {
+      "type": "image",
+      "image_idx": 0,
+      "image_path": "../task1/data/val2017/000000000139.jpg",
+      "ground_truth_caption": "A woman stands in the dining area at the table."
+    },
+    "top5": [
+      {
+        "rank": 1,
+        "caption": "a room that has some furniture and a table in it",
+        "similarity": 0.435954,
+        "is_correct_pair": false
+      },
+      {
+        "rank": 2,
+        "caption": "A woman stands in the dining area at the table.",
+        "similarity": 0.432593,
+        "is_correct_pair": true
+      },
+      {
+        "rank": 3,
+        "caption": "A room with a fireplace and a wooden table.",
+        "similarity": 0.398208,
+        "is_correct_pair": false
+      },
+      {
+        "rank": 4,
+        "caption": "A spacious living room with three windows and a wooden floor.",
+        "similarity": 0.393441,
+        "is_correct_pair": false
+      },
+      {
+        "rank": 5,
+        "caption": "A bird is walking right through a dining room.",
+        "similarity": 0.388896,
+        "is_correct_pair": false
+      }
+    ]
+  },
+  {
+    "case_id": 1,
+    "model": "BLIP2",
+    "query": {
+      "type": "image",
+      "image_idx": 52,
+      "image_path": "../task1/data/val2017/000000005503.jpg",
+      "ground_truth_caption": "a man standing in front of a toilet taking a piss"
+    },
+    "top5": [
+      {
+        "rank": 1,
+        "caption": "a man standing in front of a toilet taking a piss",
+        "similarity": 0.509427,
+        "is_correct_pair": true
+      },
+      {
+        "rank": 2,
+        "caption": "A small bathroom has an open toilet seat.",
+        "similarity": 0.478846,
+        "is_correct_pair": false
+      },
+      {
+        "rank": 3,
+        "caption": "A man climbing on a toilet bowl in a closet",
+        "similarity": 0.448864,
+        "is_correct_pair": false
+      },
+      {
+        "rank": 4,
+        "caption": "A young man bending next to a toilet.",
+        "similarity": 0.417776,
+        "is_correct_pair": false
+      },
+      {
+        "rank": 5,
+        "caption": "a person lifting a little stool with their feet and a person holding a cell phone",
+        "similarity": 0.39568,
+        "is_correct_pair": false
+      }
+    ]
+  },
+  {
+    "case_id": 2,
+    "model": "BLIP2",
+    "query": {
+      "type": "image",
+      "image_idx": 105,
+      "image_path": "../task1/data/val2017/000000010764.jpg",
+      "ground_truth_caption": "A catches crouches on a patch of dirt."
+    },
+    "top5": [
+      {
+        "rank": 1,
+        "caption": "A catches crouches on a patch of dirt.",
+        "similarity": 0.495726,
+        "is_correct_pair": true
+      },
+      {
+        "rank": 2,
+        "caption": "The baseball player is participating in an intense game,",
+        "similarity": 0.408347,
+        "is_correct_pair": false
+      },
+      {
+        "rank": 3,
+        "caption": "A batter at a game playing in a baseball game.",
+        "similarity": 0.384317,
+        "is_correct_pair": false
+      },
+      {
+        "rank": 4,
+        "caption": "A baseball player holding a bat while standing on a field.",
+        "similarity": 0.379838,
+        "is_correct_pair": false
+      },
+      {
+        "rank": 5,
+        "caption": "A baseball player holding a bat standing next to home plate.",
+        "similarity": 0.362416,
+        "is_correct_pair": false
+      }
+    ]
+  },
+  {
+    "case_id": 3,
+    "model": "BLIP2",
+    "query": {
+      "type": "image",
+      "image_idx": 157,
+      "image_path": "../task1/data/val2017/000000015956.jpg",
+      "ground_truth_caption": "A woman exercising a brown horse in a riding ring."
+    },
+    "top5": [
+      {
+        "rank": 1,
+        "caption": "A woman exercising a brown horse in a riding ring.",
+        "similarity": 0.490508,
+        "is_correct_pair": true
+      },
+      {
+        "rank": 2,
+        "caption": "a woman with a rope leading a horse",
+        "similarity": 0.454323,
+        "is_correct_pair": false
+      },
+      {
+        "rank": 3,
+        "caption": "A man riding on the back of a brown horse.",
+        "similarity": 0.36644,
+        "is_correct_pair": false
+      },
+      {
+        "rank": 4,
+        "caption": "A girl in white and pink shirt riding on a horse.",
+        "similarity": 0.356008,
+        "is_correct_pair": false
+      },
+      {
+        "rank": 5,
+        "caption": "A lady explains the process of milking a cow.",
+        "similarity": 0.34551,
+        "is_correct_pair": false
+      }
+    ]
+  },
+  {
+    "case_id": 4,
+    "model": "BLIP2",
+    "query": {
+      "type": "image",
+      "image_idx": 210,
+      "image_path": "../task1/data/val2017/000000021903.jpg",
+      "ground_truth_caption": "A man is leaning over a fence offering food to an elephant/"
+    },
+    "top5": [
+      {
+        "rank": 1,
+        "caption": "A man is leaning over a fence offering food to an elephant/",
+        "similarity": 0.517911,
+        "is_correct_pair": true
+      },
+      {
+        "rank": 2,
+        "caption": "a person standing close to an elephant",
+        "similarity": 0.463912,
+        "is_correct_pair": false
+      },
+      {
+        "rank": 3,
+        "caption": "A man getting a kiss on the neck from an elephant's trunk",
+        "similarity": 0.412566,
+        "is_correct_pair": false
+      },
+      {
+        "rank": 4,
+        "caption": "Elephants are in a ring with a person near bleachers.",
+        "similarity": 0.403864,
+        "is_correct_pair": false
+      },
+      {
+        "rank": 5,
+        "caption": "A actress standing near an elephant on a sunny day.",
+        "similarity": 0.388832,
+        "is_correct_pair": false
+      }
+    ]
+  },
+  {
+    "case_id": 5,
+    "model": "BLIP2",
+    "query": {
+      "type": "image",
+      "image_idx": 262,
+      "image_path": "../task1/data/val2017/000000027768.jpg",
+      "ground_truth_caption": "A bus which is part of the Metropolitan Transit System."
+    },
+    "top5": [
+      {
+        "rank": 1,
+        "caption": "A bus which is part of the Metropolitan Transit System.",
+        "similarity": 0.517945,
+        "is_correct_pair": true
+      },
+      {
+        "rank": 2,
+        "caption": "A very big city bus on a big street.",
+        "similarity": 0.479659,
+        "is_correct_pair": false
+      },
+      {
+        "rank": 3,
+        "caption": "A passenger bus pulling up to the side of a street.",
+        "similarity": 0.478821,
+        "is_correct_pair": false
+      },
+      {
+        "rank": 4,
+        "caption": "A white bus driving past a tall building.",
+        "similarity": 0.450302,
+        "is_correct_pair": false
+      },
+      {
+        "rank": 5,
+        "caption": "A bus traveling down a street next to a tall building.",
+        "similarity": 0.447618,
+        "is_correct_pair": false
+      }
+    ]
+  },
+  {
+    "case_id": 6,
+    "model": "BLIP2",
+    "query": {
+      "type": "image",
+      "image_idx": 315,
+      "image_path": "../task1/data/val2017/000000033638.jpg",
+      "ground_truth_caption": "A woman observing something on a kitchen stove."
+    },
+    "top5": [
+      {
+        "rank": 1,
+        "caption": "A woman observing something on a kitchen stove.",
+        "similarity": 0.548549,
+        "is_correct_pair": true
+      },
+      {
+        "rank": 2,
+        "caption": "The woman is dipping food out of the pot to eat.",
+        "similarity": 0.442006,
+        "is_correct_pair": false
+      },
+      {
+        "rank": 3,
+        "caption": "A woman stands in the dining area at the table.",
+        "similarity": 0.396215,
+        "is_correct_pair": false
+      },
+      {
+        "rank": 4,
+        "caption": "A group of women in kitchen next to pot.",
+        "similarity": 0.384895,
+        "is_correct_pair": false
+      },
+      {
+        "rank": 5,
+        "caption": "an old woman is in front of some food on a table",
+        "similarity": 0.370623,
+        "is_correct_pair": false
+      }
+    ]
+  },
+  {
+    "case_id": 7,
+    "model": "BLIP2",
+    "query": {
+      "type": "image",
+      "image_idx": 368,
+      "image_path": "../task1/data/val2017/000000040471.jpg",
+      "ground_truth_caption": "An older picture of a large kitchen with white appliances."
+    },
+    "top5": [
+      {
+        "rank": 1,
+        "caption": "An older picture of a large kitchen with white appliances.",
+        "similarity": 0.506794,
+        "is_correct_pair": true
+      },
+      {
+        "rank": 2,
+        "caption": "An all white kitchen with an electric stovetop.",
+        "similarity": 0.488656,
+        "is_correct_pair": false
+      },
+      {
+        "rank": 3,
+        "caption": "A kitchen filled with a stove top oven and a refrigerator.",
+        "similarity": 0.45325,
+        "is_correct_pair": false
+      },
+      {
+        "rank": 4,
+        "caption": "A white refrigerator freezer sitting inside of a kitchen.",
+        "similarity": 0.446773,
+        "is_correct_pair": false
+      },
+      {
+        "rank": 5,
+        "caption": "A kitchen with a refrigerator, stove and oven with cabinets.",
+        "similarity": 0.440454,
+        "is_correct_pair": false
+      }
+    ]
+  },
+  {
+    "case_id": 8,
+    "model": "BLIP2",
+    "query": {
+      "type": "image",
+      "image_idx": 420,
+      "image_path": "../task1/data/val2017/000000047769.jpg",
+      "ground_truth_caption": "a black table and stools sitting next to two windows with shutters"
+    },
+    "top5": [
+      {
+        "rank": 1,
+        "caption": "A room with a couch, table set with dinnerware and a television.",
+        "similarity": 0.452985,
+        "is_correct_pair": false
+      },
+      {
+        "rank": 2,
+        "caption": "A spacious living room with three windows and a wooden floor.",
+        "similarity": 0.432809,
+        "is_correct_pair": false
+      },
+      {
+        "rank": 3,
+        "caption": "a room that has some furniture and a table in it",
+        "similarity": 0.432004,
+        "is_correct_pair": false
+      },
+      {
+        "rank": 4,
+        "caption": "A TV sitting in a living room on top of a TV stand.",
+        "similarity": 0.41374,
+        "is_correct_pair": false
+      },
+      {
+        "rank": 5,
+        "caption": "A red living room filled with furniture and two windows.",
+        "similarity": 0.403432,
+        "is_correct_pair": false
+      }
+    ]
+  },
+  {
+    "case_id": 9,
+    "model": "BLIP2",
+    "query": {
+      "type": "image",
+      "image_idx": 473,
+      "image_path": "../task1/data/val2017/000000053529.jpg",
+      "ground_truth_caption": "A dog with a hat and a person in a truck."
+    },
+    "top5": [
+      {
+        "rank": 1,
+        "caption": "A dog with a hat and a person in a truck.",
+        "similarity": 0.528993,
+        "is_correct_pair": true
+      },
+      {
+        "rank": 2,
+        "caption": "A dog is sticking it head outside of a car window",
+        "similarity": 0.44314,
+        "is_correct_pair": false
+      },
+      {
+        "rank": 3,
+        "caption": "A dog driving an SUV in an open grass covered field.",
+        "similarity": 0.403484,
+        "is_correct_pair": false
+      },
+      {
+        "rank": 4,
+        "caption": "A dog standing on the back of a brown car.",
+        "similarity": 0.39822,
+        "is_correct_pair": false
+      },
+      {
+        "rank": 5,
+        "caption": "A black cat sits in a car and looks out.",
+        "similarity": 0.394239,
+        "is_correct_pair": false
+      }
+    ]
+  },
+  {
+    "case_id": 10,
+    "model": "BLIP2",
+    "query": {
+      "type": "image",
+      "image_idx": 525,
+      "image_path": "../task1/data/val2017/000000060090.jpg",
+      "ground_truth_caption": "A yellow commuter train parked at a train station."
+    },
+    "top5": [
+      {
+        "rank": 1,
+        "caption": "A yellow commuter train parked at a train station.",
+        "similarity": 0.497236,
+        "is_correct_pair": true
+      },
+      {
+        "rank": 2,
+        "caption": "An old yellow train is waiting at the station.",
+        "similarity": 0.485382,
+        "is_correct_pair": false
+      },
+      {
+        "rank": 3,
+        "caption": "A train sitting next to a loading platform with people standing on it.",
+        "similarity": 0.453444,
+        "is_correct_pair": false
+      },
+      {
+        "rank": 4,
+        "caption": "A green and yellow train traveling past a platform.",
+        "similarity": 0.443819,
+        "is_correct_pair": false
+      },
+      {
+        "rank": 5,
+        "caption": "a train that is on a rail road track",
+        "similarity": 0.429628,
+        "is_correct_pair": false
+      }
+    ]
+  },
+  {
+    "case_id": 11,
+    "model": "BLIP2",
+    "query": {
+      "type": "image",
+      "image_idx": 578,
+      "image_path": "../task1/data/val2017/000000066135.jpg",
+      "ground_truth_caption": "An old yellow train is waiting at the station."
+    },
+    "top5": [
+      {
+        "rank": 1,
+        "caption": "A yellow commuter train parked at a train station.",
+        "similarity": 0.511789,
+        "is_correct_pair": false
+      },
+      {
+        "rank": 2,
+        "caption": "An old yellow train is waiting at the station.",
+        "similarity": 0.510592,
+        "is_correct_pair": true
+      },
+      {
+        "rank": 3,
+        "caption": "A train sitting next to a loading platform with people standing on it.",
+        "similarity": 0.422533,
+        "is_correct_pair": false
+      },
+      {
+        "rank": 4,
+        "caption": "A green and yellow train traveling past a platform.",
+        "similarity": 0.420781,
+        "is_correct_pair": false
+      },
+      {
+        "rank": 5,
+        "caption": "a train that is on a rail road track",
+        "similarity": 0.418015,
+        "is_correct_pair": false
+      }
+    ]
+  },
+  {
+    "case_id": 12,
+    "model": "BLIP2",
+    "query": {
+      "type": "image",
+      "image_idx": 630,
+      "image_path": "../task1/data/val2017/000000073326.jpg",
+      "ground_truth_caption": "An open refrigerator including bottles of various food."
+    },
+    "top5": [
+      {
+        "rank": 1,
+        "caption": "An open refrigerator including bottles of various food.",
+        "similarity": 0.529133,
+        "is_correct_pair": true
+      },
+      {
+        "rank": 2,
+        "caption": "An open refrigerator door on a kitchen floor.",
+        "similarity": 0.473511,
+        "is_correct_pair": false
+      },
+      {
+        "rank": 3,
+        "caption": "A white refrigerator freezer sitting inside of a kitchen.",
+        "similarity": 0.429201,
+        "is_correct_pair": false
+      },
+      {
+        "rank": 4,
+        "caption": "A man looking in the refrigerator with a cat also looking inside",
+        "similarity": 0.365626,
+        "is_correct_pair": false
+      },
+      {
+        "rank": 5,
+        "caption": "A kitchen filled with a stove top oven and a refrigerator.",
+        "similarity": 0.350779,
+        "is_correct_pair": false
+      }
+    ]
+  },
+  {
+    "case_id": 13,
+    "model": "BLIP2",
+    "query": {
+      "type": "image",
+      "image_idx": 683,
+      "image_path": "../task1/data/val2017/000000080153.jpg",
+      "ground_truth_caption": "A person riding skis on top of a snow covered slope near a dog."
+    },
+    "top5": [
+      {
+        "rank": 1,
+        "caption": "A person riding skis on top of a snow covered slope near a dog.",
+        "similarity": 0.500363,
+        "is_correct_pair": true
+      },
+      {
+        "rank": 2,
+        "caption": "A man riding skis on top of snow covered ground.",
+        "similarity": 0.418061,
+        "is_correct_pair": false
+      },
+      {
+        "rank": 3,
+        "caption": "A person skiing in an open area of snow.",
+        "similarity": 0.410475,
+        "is_correct_pair": false
+      },
+      {
+        "rank": 4,
+        "caption": "A man on his skis on a snowy slope.",
+        "similarity": 0.39512,
+        "is_correct_pair": false
+      },
+      {
+        "rank": 5,
+        "caption": "A woman standing while holding a pole on snow",
+        "similarity": 0.395106,
+        "is_correct_pair": false
+      }
+    ]
+  },
+  {
+    "case_id": 14,
+    "model": "BLIP2",
+    "query": {
+      "type": "image",
+      "image_idx": 736,
+      "image_path": "../task1/data/val2017/000000085823.jpg",
+      "ground_truth_caption": "Two horses grazing on grass in the sun"
+    },
+    "top5": [
+      {
+        "rank": 1,
+        "caption": "Two Zebras grazing together in a grassy area.",
+        "similarity": 0.485762,
+        "is_correct_pair": false
+      },
+      {
+        "rank": 2,
+        "caption": "Three zebras munching on grass in their natural habitat.",
+        "similarity": 0.458699,
+        "is_correct_pair": false
+      },
+      {
+        "rank": 3,
+        "caption": "Two zebras in an open field with grass.",
+        "similarity": 0.442476,
+        "is_correct_pair": false
+      },
+      {
+        "rank": 4,
+        "caption": "Two zebras graze on grass inside of an enclosure.",
+        "similarity": 0.43141,
+        "is_correct_pair": false
+      },
+      {
+        "rank": 5,
+        "caption": "The zebras are standing around and grazing in the pasture.",
+        "similarity": 0.426065,
+        "is_correct_pair": false
+      }
+    ]
+  },
+  {
+    "case_id": 15,
+    "model": "BLIP2",
+    "query": {
+      "type": "image",
+      "image_idx": 788,
+      "image_path": "../task1/data/val2017/000000091921.jpg",
+      "ground_truth_caption": "A zebra standing next to a  zebra laying on the ground."
+    },
+    "top5": [
+      {
+        "rank": 1,
+        "caption": "A zebra standing next to a  zebra laying on the ground.",
+        "similarity": 0.510629,
+        "is_correct_pair": true
+      },
+      {
+        "rank": 2,
+        "caption": "Two zebras in an open field with grass.",
+        "similarity": 0.449734,
+        "is_correct_pair": false
+      },
+      {
+        "rank": 3,
+        "caption": "A zebra in the grass who is cleaning himself.",
+        "similarity": 0.443281,
+        "is_correct_pair": false
+      },
+      {
+        "rank": 4,
+        "caption": "Two zebras graze on grass inside of an enclosure.",
+        "similarity": 0.42741,
+        "is_correct_pair": false
+      },
+      {
+        "rank": 5,
+        "caption": "An outdoor area with many animals inluding a zebra and a rhinoceros.",
+        "similarity": 0.422627,
+        "is_correct_pair": false
+      }
+    ]
+  },
+  {
+    "case_id": 16,
+    "model": "BLIP2",
+    "query": {
+      "type": "image",
+      "image_idx": 841,
+      "image_path": "../task1/data/val2017/000000098716.jpg",
+      "ground_truth_caption": "Elderly man sitting on a bench facing the beach."
+    },
+    "top5": [
+      {
+        "rank": 1,
+        "caption": "Elderly man sitting on a bench facing the beach.",
+        "similarity": 0.509563,
+        "is_correct_pair": true
+      },
+      {
+        "rank": 2,
+        "caption": "The man is sitting on the arm of a bench near a woman.",
+        "similarity": 0.450846,
+        "is_correct_pair": false
+      },
+      {
+        "rank": 3,
+        "caption": "Two people sitting on a bench silhouetted against the sea.",
+        "similarity": 0.449593,
+        "is_correct_pair": false
+      },
+      {
+        "rank": 4,
+        "caption": "A man with his shirt off sitting by the shoreline sunning himself.",
+        "similarity": 0.436588,
+        "is_correct_pair": false
+      },
+      {
+        "rank": 5,
+        "caption": "A man sitting on a bench with a tall building behind him.",
+        "similarity": 0.416749,
+        "is_correct_pair": false
+      }
+    ]
+  },
+  {
+    "case_id": 17,
+    "model": "BLIP2",
+    "query": {
+      "type": "image",
+      "image_idx": 893,
+      "image_path": "../task1/data/val2017/000000105264.jpg",
+      "ground_truth_caption": "A group of young men standing on top of a sandy beach."
+    },
+    "top5": [
+      {
+        "rank": 1,
+        "caption": "A group of young men standing on top of a sandy beach.",
+        "similarity": 0.43646,
+        "is_correct_pair": true
+      },
+      {
+        "rank": 2,
+        "caption": "many people on a beach with a kite flying in the sky",
+        "similarity": 0.358483,
+        "is_correct_pair": false
+      },
+      {
+        "rank": 3,
+        "caption": "a cow stares as it stands next to a body of water",
+        "similarity": 0.345909,
+        "is_correct_pair": false
+      },
+      {
+        "rank": 4,
+        "caption": "A person standing in shore of beach with a frisbee in the sky.",
+        "similarity": 0.32773,
+        "is_correct_pair": false
+      },
+      {
+        "rank": 5,
+        "caption": "A group of people wading around a large body of water.",
+        "similarity": 0.326625,
+        "is_correct_pair": false
+      }
+    ]
+  },
+  {
+    "case_id": 18,
+    "model": "BLIP2",
+    "query": {
+      "type": "image",
+      "image_idx": 946,
+      "image_path": "../task1/data/val2017/000000111609.jpg",
+      "ground_truth_caption": "A man is sleeping with the covers pulled up high."
+    },
+    "top5": [
+      {
+        "rank": 1,
+        "caption": "A man is sleeping with the covers pulled up high.",
+        "similarity": 0.495121,
+        "is_correct_pair": true
+      },
+      {
+        "rank": 2,
+        "caption": "A man who fell asleep with phone on face",
+        "similarity": 0.403439,
+        "is_correct_pair": false
+      },
+      {
+        "rank": 3,
+        "caption": "a sleeping child in a bed with a black and white cover",
+        "similarity": 0.373404,
+        "is_correct_pair": false
+      },
+      {
+        "rank": 4,
+        "caption": "A cat sleeping on a bed next to a laptop computer.",
+        "similarity": 0.371161,
+        "is_correct_pair": false
+      },
+      {
+        "rank": 5,
+        "caption": "A young boy laying in bed with a pacifier in his mouth",
+        "similarity": 0.353433,
+        "is_correct_pair": false
+      }
+    ]
+  },
+  {
+    "case_id": 19,
+    "model": "BLIP2",
+    "query": {
+      "type": "image",
+      "image_idx": 999,
+      "image_path": "../task1/data/val2017/000000119233.jpg",
+      "ground_truth_caption": "A cat sprawled out over the top of a laptop computer keyboard."
+    },
+    "top5": [
+      {
+        "rank": 1,
+        "caption": "A cat resting on an open laptop computer.",
+        "similarity": 0.48716,
+        "is_correct_pair": false
+      },
+      {
+        "rank": 2,
+        "caption": "A cat sprawled out over the top of a laptop computer keyboard.",
+        "similarity": 0.486716,
+        "is_correct_pair": true
+      },
+      {
+        "rank": 3,
+        "caption": "A brown and black cat laying on laptop next to a chair.",
+        "similarity": 0.449342,
+        "is_correct_pair": false
+      },
+      {
+        "rank": 4,
+        "caption": "A cat looking like it is using a laptop",
+        "similarity": 0.443854,
+        "is_correct_pair": false
+      },
+      {
+        "rank": 5,
+        "caption": "A KITTEN NAPPING ON THE KEYBOARD OF A LAPTOP.",
+        "similarity": 0.442029,
+        "is_correct_pair": false
+      }
+    ]
+  }
+]
